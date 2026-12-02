@@ -1,54 +1,77 @@
-    # House Price Prediction AI/ML Project
+# House Price Prediction
 
-    This project involves building a machine learning model to predict house prices based on various features. The dataset used for this project is from the Kaggle competition "House Prices - Advanced Regression Techniques". The goal is to develop a model that accurately predicts house prices given a set of input features.
+![Project Status](https://img.shields.io/badge/Status-Completed-success)
+![Python](https://img.shields.io/badge/Python-3.8+-blue)
+![License](https://img.shields.io/badge/License-MIT-green)
 
-    ## Kaggle Competition
-    - Dataset: [House Prices - Advanced Regression Techniques](https://www.kaggle.com/c/house-prices-advanced-regression-techniques)
-    - Model Score: 87.16% (R-squared score)
+## 📋 Project Overview
 
-    ## File Structure
-    - `house_price_prediction.ipynb`: Jupyter Notebook containing the code for data preprocessing, exploratory data analysis (EDA), feature engineering, model training, and prediction.
-    - `submission.csv`: CSV file containing the predicted house prices for the test dataset.
-    - `gbr.pkl`: Pickle file containing the trained GradientBoostingRegressor model.
+A machine learning model that predicts house prices based on various features using the Kaggle "House Prices - Advanced Regression Techniques" dataset.
 
-    ## Libraries Used
-    - NumPy
-    - Pandas
-    - Matplotlib
-    - Seaborn
-    - Scikit-learn
-    - XGBoost
+- **Model Score**: 87.16% R-squared
+- **Best Model**: GradientBoostingRegressor
 
-    ## Data Loading and Analysis
-    - The training and test datasets are loaded from CSV files.
-    - Exploratory data analysis is performed to understand the structure and characteristics of the data.
-    - Data visualization techniques such as histograms, box plots, and heatmaps are used to analyze the distribution of features and identify missing values.
+## 🗂️ File Structure
 
-    ## Data Preprocessing
-    - Missing values are handled using appropriate techniques such as imputation or dropping columns.
-    - Categorical variables are encoded using one-hot encoding.
-    - Numerical features are standardized to ensure uniformity and improve model performance.
+```
+House-Price-Prediction/
+│
+├── house_price_prediction.ipynb   # EDA, feature engineering, model training
+├── submission.csv                 # Predicted house prices for test set
+└── gbr.pkl                        # Saved trained model
+```
 
-    ## Model Selection and Training
-    - Several regression models are considered, including Linear Regression, SVR, SGDRegressor, KNeighborsRegressor, DecisionTreeRegressor, RandomForestRegressor, GradientBoostingRegressor, XGBRegressor, and MLPRegressor.
-    - Cross-validation is used to evaluate each model's performance based on the R-squared score.
-    - The GradientBoostingRegressor model is selected based on its superior performance.
+## 🛠️ Libraries Used
 
-    ## Model Evaluation and Prediction
-    - The selected model is trained on the training dataset.
-    - The trained model is used to make predictions on the test dataset.
-    - The predictions are saved to a CSV file (`submission.csv`) for submission.
+- NumPy
+- Pandas
+- Matplotlib
+- Seaborn
+- Scikit-learn
+- XGBoost
 
+## 🔍 Workflow
 
-    ## Additional Notes
-    - The `submission.csv` file contains the predicted house prices for the test dataset.
-    - The trained model (`gbr.pkl`) is stored as a pickle file for future use or deployment.
+### Data Loading & Analysis
+- Training and test datasets loaded from CSV files
+- EDA performed using histograms, box plots, and heatmaps
+- Missing values and feature distributions identified
 
-    For any further inquiries or improvements, feel free to reach out.
+### Data Preprocessing
+- Missing values handled via imputation or column removal
+- Categorical variables encoded with one-hot encoding
+- Numerical features standardized for uniform model input
 
-    ## 👤 Author
+### Model Selection & Training
+Models evaluated with cross-validation (R-squared score):
+- Linear Regression, SVR, SGDRegressor
+- KNeighborsRegressor, DecisionTreeRegressor
+- RandomForestRegressor, **GradientBoostingRegressor** ✅
+- XGBRegressor, MLPRegressor
 
-    **Sayam Batra**
+GradientBoostingRegressor selected for best performance.
 
-    - Portfolio: [sayambatra.in/portfolio](https://sayambatra.in/portfolio)
-    - GitHub: [@thesayambatra](https://github.com/thesayambatra)
+### Prediction
+- Final model trained on full training set
+- Predictions saved to `submission.csv`
+- Trained model serialized to `gbr.pkl`
+
+## 🚀 Getting Started
+
+```bash
+git clone https://github.com/thesayambatra/House-Price-Prediction.git
+cd House-Price-Prediction
+pip install numpy pandas matplotlib seaborn scikit-learn xgboost
+jupyter notebook house_price_prediction.ipynb
+```
+
+## 👤 Author
+
+**Sayam Batra**
+
+- Portfolio: [sayambatra.in/portfolio](https://sayambatra.in/portfolio)
+- GitHub: [@thesayambatra](https://github.com/thesayambatra)
+
+## 📄 License
+
+This project is licensed under the MIT License.
